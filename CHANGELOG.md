@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.19 (2026-12-23)
+
+- 插件安装清单新增 DSH 0.4.0-alpha.1、Cordis 4.2.2-alpha.1、Schemastery 3.20.2-alpha.1、React 19.3.1，保留原版本范围。
+- The plugin manifest now accepts DSH 0.4.0-alpha.1, Cordis 4.2.2-alpha.1, Schemastery 3.20.2-alpha.1, React 19.3.1. Previous version ranges remain in the manifest.
+
 ## 0.1.16 (2026-10-20)
 
 - Build CSS modules from repository-relative paths and sort their class maps so shipped bundles exclude machine paths and preserve styles across checkout locations.
